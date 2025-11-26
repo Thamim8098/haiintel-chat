@@ -1,0 +1,38 @@
+{
+  "responses": [
+    {
+      "id": "r1",
+      "input_examples": [
+        "what is haiintel?",
+        "who are you?"
+      ],
+      "reply": "HaiIntel builds human-centered AI experiences focusing on design, performance, and intelligence.",
+      "followups": [
+        "Show me services",
+        "How do you build models?",
+        "Tell me more about design"
+      ]
+    },
+    {
+      "id": "r2",
+      "input_examples": [
+        "pricing",
+        "cost"
+      ],
+      "reply": "We offer tailored enterprise solutions. Pricing varies by scope\u2014contact us for a quote.",
+      "followups": [
+        "Contact sales",
+        "Request demo"
+      ]
+    },
+    {
+      "id": "fallback",
+      "input_examples": [],
+      "reply": "I don't have a precise answer for that. Would you like a short summary of HaiIntel?",
+      "followups": [
+        "Yes, summarize",
+        "Show website"
+      ]
+    }
+  ]
+}
